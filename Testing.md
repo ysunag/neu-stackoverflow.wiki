@@ -1,4 +1,5 @@
 Test cases: 
+
 i. A user related to another user: Student Alice has a question. Teacher Jackie provides an answer to the question, if Alice like the answer, she could choose to follow teacher Jackie.
 
 ii. A user could search a favorite image and set as his/her profile image. 
