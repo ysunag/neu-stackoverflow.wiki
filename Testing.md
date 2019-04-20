@@ -18,4 +18,4 @@ x. An admin edits/updates a particular user info
 
 xi. An admin removes a user, or delete a post if necessary
 
-viii. Users could register themselves, An admin creates a user functionality is not suitable in this website.
+Note: Users could register themselves, An admin creates a user functionality is not suitable in this website.
