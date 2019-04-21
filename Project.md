@@ -17,7 +17,7 @@ Teachers could register with their NEU teacher email address. After logged in, t
 A NEU admin can only register with admin private key. An admin can read through all user info: NEU students, NEU teachers and non-NEU guests. An admin can edit user info and delete an invalid user. The admin can also read through questions and answers from users, and have the choice to delete a post if necessary.
 
 4. Guest
-A non-NEU visitor can also register. A visitor can read through questions and answers from NEU students and teachers but have no right to write a post. If interested in an answer, the visitor can follow the post owner.
+A non-NEU visitor can also register. A visitor can read through questions and answers from NEU students and teachers but have no right to write a post. If interested in an answer, the visitor can follow the post owner. What's more, a Facebook login strategy allows the visitor to register with his/her Facebook account.
 
 Object:
 
